@@ -104,7 +104,9 @@ class AbrigoAnimais {
     }
     resultado.sort();
 
-    return { lista: resultado };
+    return {
+      lista: resultado
+    };
   }
 }
 
